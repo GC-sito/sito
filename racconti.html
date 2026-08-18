@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+
+  <title>Racconti</title>
+
+  <meta name="description" content="Romanzi di narrativa multigenere. Storie di identità, legami e scelte difficili, da un'autrice indie." />
+  <meta name="keywords" content="romanzo, narrativa, scrittura creativa, scrittrice indie, romance, fantasy, horror, introspezione" />
+  <meta name="robots" content="index, follow" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="page-container">
+
+    <!-- HEADER / NAV -->
+    <header class="site-header">
+      <nav class="nav-bar">
+
+        <div class="nav-logo">gaia coltorti author</div>
+
+        <!-- Checkbox per hamburger -->
+        <input type="checkbox" id="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle-label">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="romanzi.html">Romanzi</a></li>
+          <li><a href="racconti.html">Racconti</a></li>
+          <!-- <li><a href="scrittura-creativa.html">Scrittura</a></li> -->
+        </ul>
+
+      </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main class="site-main">
+
+      <section class="romanzi-grid">
+
+        <!-- CARD RACCONTO 1 -->
+        <article class="romanzo-card">
+
+          <img
+            src="img/una questione di attesa.jpg"
+            alt="Copertina del racconto Una questione di attesa"
+            class="romanzo-cover"
+          />
+        
+          <div class="romanzo-content">
+        
+            <a
+              href="pdf/racconti/Una questione di attesa - genere cosy fantasy.pdf"
+              class="cta-button small"
+              target="_blank"
+            >
+              Scarica racconto
+            </a>
+            <div class="racconto-meta">
+              <h3 class="racconto-titolo">Una questione di attesa</h3>
+              <p class="racconto-genere">cozy fantasy</p>
+            </div>
+        
+          </div>
+        
+        </article>      
+
+        <!-- CARD RACCONTO 2 -->
+        <article class="romanzo-card">
+
+          <img
+            src="img/quando la casa non dorme.jpg"
+            alt="Copertina del racconto quando la casa non dorme"
+            class="romanzo-cover"
+          />
+        
+          <div class="romanzo-content">
+        
+            <a
+              href="pdf/racconti/Quando la casa non dorme.pdf"
+              class="cta-button small"
+              target="_blank"
+            >
+              Scarica racconto
+            </a>
+            <div class="racconto-meta">
+              <h3 class="racconto-titolo">Quando la casa non dorme</h3>
+              <p class="racconto-genere">gotico contemporaneo, horror psicologico</p>
+            </div>
+        
+          </div>
+        
+        </article> 
+          
+
+          
+
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <p class="footer-text">
+        © <span id="current-year"></span> Gaia Coltorti
+      </p>
+    </footer>   
+
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
